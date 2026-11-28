@@ -19,7 +19,7 @@ version: "1.0.0"
 date-released: "2026-10-28"
 license: MIT
 repository-code: "https://github.com/rodrodr/parlaibero-explorer"
-url: "https://rodrodr.github.io/parlaibero-explorer/"
+url: "https://explora.parlaibero.es/"
 keywords:
   - parliamentary speeches
   - legislative debates
